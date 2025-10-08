@@ -1,0 +1,657 @@
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 21536 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:09:38 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:09:39 [RequestID: ]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:09:39 [RequestID: ]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 928 ms
+2025-10-08 11:09:39 [RequestID: ]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:09:39 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:09:39 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:09:39 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 4.014 seconds (process running for 8.67)
+2025-10-08 11:11:02 [RequestID: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:11:02 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:11:08 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 9260 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:11:08 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:11:08 [RequestID: ]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:11:08 [RequestID: ]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 734 ms
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:11:09 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.638 seconds (process running for 2.444)
+2025-10-08 11:11:16 [RequestID: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 5 class path changes (0 additions, 5 deletions, 0 modifications)
+2025-10-08 11:11:16 [RequestID: ]	[Thread-1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:11:16 [RequestID: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:16 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:11:16 [RequestID: ]	[Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 9260 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 162 ms
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.282 seconds (process running for 9.149)
+2025-10-08 11:11:16 [RequestID: ]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:11:17 [RequestID: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
+2025-10-08 11:11:17 [RequestID: ]	[Thread-5] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:11:17 [RequestID: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:17 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:11:17 [RequestID: ]	[Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 9260 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 191 ms
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.314 seconds (process running for 10.936)
+2025-10-08 11:11:18 [RequestID: ]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:11:19 [RequestID: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 3 class path changes (3 additions, 0 deletions, 0 modifications)
+2025-10-08 11:11:19 [RequestID: ]	[Thread-9] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:11:19 [RequestID: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:19 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:11:19 [RequestID: ]	[Thread-9] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:19 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 9260 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:11:19 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 163 ms
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.433 seconds (process running for 12.839)
+2025-10-08 11:11:20 [RequestID: ]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:11:53 [RequestID: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-10-08 11:11:53 [RequestID: ]	[Thread-13] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:11:53 [RequestID: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:53 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:11:53 [RequestID: ]	[Thread-13] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 9260 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 126 ms
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.201 seconds (process running for 45.903)
+2025-10-08 11:11:53 [RequestID: ]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:13:16 [RequestID: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:13:16 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:13:21 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 31928 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:13:21 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:13:21 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:13:21 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 707 ms
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:13:22 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.541 seconds (process running for 2.147)
+2025-10-08 11:13:38 [RequestID: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:13:38 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:13:41 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 28996 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:13:41 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:13:41 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:13:41 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 725 ms
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:13:42 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.763 seconds (process running for 2.577)
+2025-10-08 11:14:55 [RequestID: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-10-08 11:14:55 [RequestID: ]	[Thread-1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:14:55 [RequestID: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:55 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:14:55 [RequestID: ]	[Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 28996 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 131 ms
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.25 seconds (process running for 75.29)
+2025-10-08 11:14:55 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:14:56 [RequestID: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-10-08 11:14:56 [RequestID: ]	[Thread-5] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:14:56 [RequestID: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:56 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:14:56 [RequestID: ]	[Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:56 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 28996 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:14:56 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 116 ms
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.211 seconds (process running for 76.95)
+2025-10-08 11:14:57 [RequestID: log trace application start successfully...]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:15:58 [RequestID: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:15:58 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 26652 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:16:03 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 740 ms
+2025-10-08 11:16:04 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:16:04 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:16:04 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:16:04 [RequestID: 8c93b253-e251-44b1-93f1-85653e805053]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.652 seconds (process running for 2.411)
+2025-10-08 11:16:32 [RequestID: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:16:32 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 7544 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:16:37 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 708 ms
+2025-10-08 11:16:38 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:16:38 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:16:38 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:16:38 [RequestID: a4e95a97-dd3d-446b-bf3f-36bbc2a070ec]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.591 seconds (process running for 2.257)
+2025-10-08 11:18:02 [RequestID: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:18:02 [RequestID: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:18:07 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 27268 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:18:07 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:18:07 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:18:07 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 701 ms
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:18:08 [Trace Id: d782390b-14e6-4eff-beef-8734103ab5a0]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.53 seconds (process running for 2.123)
+2025-10-08 11:18:31 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:18:31 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 32228 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:18:33 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 715 ms
+2025-10-08 11:18:34 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:18:34 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:18:34 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:18:34 [Trace Id: f80d1f9e-95de-4c25-8540-f960aa55c65c]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.57 seconds (process running for 2.37)
+2025-10-08 11:19:09 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:19:09 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:19:12 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 22432 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:19:12 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:19:12 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:19:12 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 803 ms
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-10-08 11:19:13 [Trace Id: 1a2d3311-afde-44b8-ac23-019710cdc5ac]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.71 seconds (process running for 2.378)
+2025-10-08 11:19:56 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:19:56 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 25888 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:22:13 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 725 ms
+2025-10-08 11:22:14 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:22:14 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-08 11:22:14 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-10-08 11:22:14 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-10-08 11:22:14 [Trace Id: 857b3a3b-421d-49c3-9ac5-7023e414a035]	[restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-10-08 11:22:42 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 24268 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:22:42 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:22:42 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:22:42 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:22:43 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:22:43 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:22:43 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:22:43 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:22:43 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:22:43 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 791 ms
+2025-10-08 11:22:44 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:22:44 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:22:44 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:22:44 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.661 seconds (process running for 2.553)
+2025-10-08 11:22:50 [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191]	[Thread-4] INFO  log.trace.LogTraceApplication - [Trace Id: 2af3dbd9-5007-4ec8-a9c4-98915727c191] Application shutdown initiated.
+2025-10-08 11:22:50 [Trace Id: d585a556-4e67-4211-8ace-f4a0623499e7]	[Thread-0] INFO  log.trace.LogTraceApplication - [Trace Id: d585a556-4e67-4211-8ace-f4a0623499e7] Application shutdown initiated.
+2025-10-08 11:22:50 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:22:50 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:48:30 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23104 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:48:30 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:48:30 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:48:30 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1041 ms
+2025-10-08 11:48:31 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:48:32 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:48:32 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:48:32 [Trace Id: 1449a2b7-80e3-492e-a1a4-e29fbbe64633]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.984 seconds (process running for 2.792)
+2025-10-08 11:48:38 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:48:38 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:48:38 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-10-08 11:48:38 [Trace Id: ce157d2a-7bdb-4858-87b2-95b6b5806b8e]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/sample/
+2025-10-08 11:48:38 [Trace Id: ce157d2a-7bdb-4858-87b2-95b6b5806b8e]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 404
+2025-10-08 11:48:45 [Trace Id: 0382e966-09c5-42b6-a1ca-eea9a72a65cf]	[http-nio-90-exec-2] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:48:45 [Trace Id: 0382e966-09c5-42b6-a1ca-eea9a72a65cf]	[http-nio-90-exec-2] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:48:53 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:48:53 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:48:58 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 32616 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:48:58 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:48:58 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:48:58 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 788 ms
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:48:59 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:49:00 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:49:00 [Trace Id: 9f491a87-1b5d-4b33-bb38-d7174737e2a7]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.662 seconds (process running for 2.311)
+2025-10-08 11:49:04 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:49:04 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:49:04 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-10-08 11:49:04 [Trace Id: f1e1509f-738d-44f1-bd30-81edbead1a5d]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:49:04 [Trace Id: f1e1509f-738d-44f1-bd30-81edbead1a5d]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:50:32 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:50:32 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:50:37 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 30624 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:50:37 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:50:37 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:50:37 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:50:38 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:50:38 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:50:38 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:50:38 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:50:38 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:50:38 [Trace Id: a3998af7-88bc-4b35-a4b1-148c3c74131b]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 813 ms
+2025-10-08 11:50:38 [Trace Id: bc13f87d-6fad-44b7-afff-d73060ff55d6]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:50:38 [Trace Id: bc13f87d-6fad-44b7-afff-d73060ff55d6]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:50:38 [Trace Id: bc13f87d-6fad-44b7-afff-d73060ff55d6]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:50:38 [Trace Id: bc13f87d-6fad-44b7-afff-d73060ff55d6]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.678 seconds (process running for 2.325)
+2025-10-08 11:50:43 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:50:43 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:50:43 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-10-08 11:50:43 [Trace Id: d42bd7b3-f89e-46bd-948a-b1b298c0acc2]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:50:43 [Trace Id: d42bd7b3-f89e-46bd-948a-b1b298c0acc2]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:52:00 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:52:00 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:52:05 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 30944 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:52:05 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:52:05 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:52:05 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:52:06 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:52:06 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:52:06 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:52:06 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:52:06 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:52:06 [Trace Id: 0e46ebfd-c946-436c-9350-5a692d57665e]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 850 ms
+2025-10-08 11:52:06 [Trace Id: a23c2ef8-8240-41fe-99e9-23c345cfe04b]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:52:06 [Trace Id: a23c2ef8-8240-41fe-99e9-23c345cfe04b]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:52:06 [Trace Id: a23c2ef8-8240-41fe-99e9-23c345cfe04b]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:52:06 [Trace Id: a23c2ef8-8240-41fe-99e9-23c345cfe04b]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.699 seconds (process running for 2.342)
+2025-10-08 11:52:29 [Trace Id: ]	[http-nio-90-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:52:29 [Trace Id: ]	[http-nio-90-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:52:29 [Trace Id: ]	[http-nio-90-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-10-08 11:52:29 [Trace Id: efce13ba-710b-479d-acbb-ff81c47a6de2]	[http-nio-90-exec-2] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:52:29 [Trace Id: efce13ba-710b-479d-acbb-ff81c47a6de2]	[http-nio-90-exec-2] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:53:25 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:53:25 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:53:28 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 31156 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:53:28 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:53:28 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:53:28 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:53:29 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:53:29 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:53:29 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:53:29 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:53:29 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:53:29 [Trace Id: 14f0adb0-0f0d-4eea-be23-e756c5fae9bc]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 729 ms
+2025-10-08 11:53:29 [Trace Id: 9e9790cb-dcf5-401b-a9ca-14cc98457852]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:53:29 [Trace Id: 9e9790cb-dcf5-401b-a9ca-14cc98457852]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:53:29 [Trace Id: 9e9790cb-dcf5-401b-a9ca-14cc98457852]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:53:29 [Trace Id: 9e9790cb-dcf5-401b-a9ca-14cc98457852]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.561 seconds (process running for 2.136)
+2025-10-08 11:53:38 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:53:38 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:53:38 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-10-08 11:53:38 [Trace Id: a346fad1-67c8-4b86-aebe-8875d858c2e0]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:53:38 [Trace Id: a346fad1-67c8-4b86-aebe-8875d858c2e0]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:55:33 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:55:33 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:55:36 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23720 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:55:36 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:55:36 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:55:36 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:55:37 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:55:37 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:55:37 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:55:37 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:55:37 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:55:37 [Trace Id: 827a79d0-a8af-4cf8-944e-b11fc0bf6bf1]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 810 ms
+2025-10-08 11:55:37 [Trace Id: 12791b84-524e-4776-9eda-1dbeeb9c88aa]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:55:37 [Trace Id: 12791b84-524e-4776-9eda-1dbeeb9c88aa]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:55:37 [Trace Id: 12791b84-524e-4776-9eda-1dbeeb9c88aa]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:55:37 [Trace Id: 12791b84-524e-4776-9eda-1dbeeb9c88aa]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.66 seconds (process running for 2.318)
+2025-10-08 11:55:45 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:55:45 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 29340 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:55:48 [Trace Id: de36102c-fddf-4a5d-8f35-1d830ab71393]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 883 ms
+2025-10-08 11:55:49 [Trace Id: 00fec574-8cb5-4af6-ae4b-8fc0c3bb82c3]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:55:49 [Trace Id: 00fec574-8cb5-4af6-ae4b-8fc0c3bb82c3]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:55:49 [Trace Id: 00fec574-8cb5-4af6-ae4b-8fc0c3bb82c3]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:55:49 [Trace Id: 00fec574-8cb5-4af6-ae4b-8fc0c3bb82c3]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 2.158 seconds (process running for 2.846)
+2025-10-08 11:55:56 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:55:56 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:55:56 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-10-08 11:55:56 [Trace Id: 6f87a8ec-c7b2-4c7b-927a-ad9f49bd9d99]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:55:56 [Trace Id: 6f87a8ec-c7b2-4c7b-927a-ad9f49bd9d99]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:56:29 [Trace Id: ]	[File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-10-08 11:56:29 [Trace Id: ]	[Thread-1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:56:29 [Trace Id: ]	[tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:56:29 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:56:29 [Trace Id: ]	[Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-90"]
+2025-10-08 11:56:29 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 29340 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:56:29 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:56:30 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:56:30 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:56:30 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:56:30 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:56:30 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:56:30 [Trace Id: 3708979c-be8c-492b-a0aa-e530bed1c9cc]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 282 ms
+2025-10-08 11:56:30 [Trace Id: 3cff476d-fdad-453a-8987-a86a5071aab3]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:56:30 [Trace Id: 3cff476d-fdad-453a-8987-a86a5071aab3]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:56:30 [Trace Id: 3cff476d-fdad-453a-8987-a86a5071aab3]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:56:30 [Trace Id: 3cff476d-fdad-453a-8987-a86a5071aab3]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.418 seconds (process running for 43.884)
+2025-10-08 11:56:30 [Trace Id: 3cff476d-fdad-453a-8987-a86a5071aab3]	[restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 11:56:30 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 11:56:30 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 11:56:30 [Trace Id: ]	[http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-10-08 11:56:30 [Trace Id: 9ee44fa3-5d41-409e-8ae2-8c5577f80632]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:56:30 [Trace Id: 9ee44fa3-5d41-409e-8ae2-8c5577f80632]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:56:31 [Trace Id: a008fb9c-3ea2-4b61-9ac1-b2bd748cea3d]	[http-nio-90-exec-2] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:56:31 [Trace Id: a008fb9c-3ea2-4b61-9ac1-b2bd748cea3d]	[http-nio-90-exec-2] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:56:32 [Trace Id: fa8b7201-1e57-4559-9885-398fb7a0370e]	[http-nio-90-exec-3] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:56:32 [Trace Id: fa8b7201-1e57-4559-9885-398fb7a0370e]	[http-nio-90-exec-3] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:57:15 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:57:15 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 31464 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:57:18 [Trace Id: e3cbc219-1327-4915-94b6-94d3aea1d072]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 784 ms
+2025-10-08 11:57:19 [Trace Id: 4d4e0b09-dbde-4161-8727-0b05e1d42f40]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:57:19 [Trace Id: 4d4e0b09-dbde-4161-8727-0b05e1d42f40]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:57:19 [Trace Id: 4d4e0b09-dbde-4161-8727-0b05e1d42f40]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:57:19 [Trace Id: 4d4e0b09-dbde-4161-8727-0b05e1d42f40]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.634 seconds (process running for 2.255)
+2025-10-08 11:57:39 [Trace Id: d95eb873-8aac-40cf-8d38-811c187a702e]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/
+2025-10-08 11:57:39 [Trace Id: d95eb873-8aac-40cf-8d38-811c187a702e]	[http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 11:57:59 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:57:59 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:58:02 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 12212 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:58:02 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:58:02 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:58:02 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:58:03 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:58:03 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:03 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:58:03 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:58:03 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:58:03 [Trace Id: 9b067f54-6c18-4dea-be18-877ccb661b09]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 894 ms
+2025-10-08 11:58:04 [Trace Id: a5a0c542-018c-4c95-9361-faf7e774fdba]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:58:04 [Trace Id: a5a0c542-018c-4c95-9361-faf7e774fdba]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:04 [Trace Id: a5a0c542-018c-4c95-9361-faf7e774fdba]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:58:04 [Trace Id: a5a0c542-018c-4c95-9361-faf7e774fdba]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.743 seconds (process running for 2.438)
+2025-10-08 11:58:10 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:58:10 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 10796 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:58:13 [Trace Id: 09580e8c-413b-4a09-9e8d-289bf428b802]	[restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 759 ms
+2025-10-08 11:58:14 [Trace Id: 3069efb5-ed6a-4fc2-b614-5081717d8754]	[restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:58:14 [Trace Id: 3069efb5-ed6a-4fc2-b614-5081717d8754]	[restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:14 [Trace Id: 3069efb5-ed6a-4fc2-b614-5081717d8754]	[restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:58:14 [Trace Id: 3069efb5-ed6a-4fc2-b614-5081717d8754]	[restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.601 seconds (process running for 2.233)
+2025-10-08 11:58:34 [Trace Id: ]	[SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:58:34 [Trace Id: ]	[tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:58:37 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 13152 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:58:37 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:58:37 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:58:37 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:58:38 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:58:38 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:38 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:58:38 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:58:38 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:58:38 [Trace Id: d6edd91e-da16-4c2a-82d8-c30259a85487] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 784 ms
+2025-10-08 11:58:38 [Trace Id: c5b5dd9b-89f3-4be3-9bc8-6a191aa76357] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:58:38 [Trace Id: c5b5dd9b-89f3-4be3-9bc8-6a191aa76357] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:38 [Trace Id: c5b5dd9b-89f3-4be3-9bc8-6a191aa76357] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:58:38 [Trace Id: c5b5dd9b-89f3-4be3-9bc8-6a191aa76357] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.715 seconds (process running for 2.353)
+2025-10-08 11:58:47 [Trace Id: ] [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:58:47 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:58:50 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 14176 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:58:50 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:58:50 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:58:50 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:58:51 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:58:51 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:51 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:58:51 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:58:51 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:58:51 [Trace Id: 3889d734-1f3b-4225-8aff-51c1be797343] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 787 ms
+2025-10-08 11:58:51 [Trace Id: 62ae1fd8-0d39-4fc0-a004-0497ca06c896] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:58:51 [Trace Id: 62ae1fd8-0d39-4fc0-a004-0497ca06c896] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:58:51 [Trace Id: 62ae1fd8-0d39-4fc0-a004-0497ca06c896] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:58:51 [Trace Id: 62ae1fd8-0d39-4fc0-a004-0497ca06c896] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.617 seconds (process running for 2.244)
+2025-10-08 11:58:58 [Trace Id: ] [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 11:58:58 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 22644 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 11:59:08 [Trace Id: 61a9024d-bb4e-433a-8da1-4192c59b1bc7] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 798 ms
+2025-10-08 11:59:09 [Trace Id: 7377f6c7-bf63-426b-a6fc-a552caa223ab] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 11:59:09 [Trace Id: 7377f6c7-bf63-426b-a6fc-a552caa223ab] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 11:59:09 [Trace Id: 7377f6c7-bf63-426b-a6fc-a552caa223ab] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 11:59:09 [Trace Id: 7377f6c7-bf63-426b-a6fc-a552caa223ab] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.738 seconds (process running for 2.403)
+2025-10-08 12:00:17 [Trace Id: ] [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 12:00:17 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 12:00:23 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23468 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 12:00:23 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 12:00:23 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 12:00:23 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 12:00:24 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 12:00:24 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:00:24 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 12:00:24 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 12:00:24 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 12:00:24 [Trace Id: 2766aee3-71d9-42c7-849c-a2c8f3d1e1f5] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 825 ms
+2025-10-08 12:00:24 [Trace Id: ce9844e9-1a3b-4247-97d4-ebf66e973fe8] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 12:00:24 [Trace Id: ce9844e9-1a3b-4247-97d4-ebf66e973fe8] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 12:00:24 [Trace Id: ce9844e9-1a3b-4247-97d4-ebf66e973fe8] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 12:00:24 [Trace Id: ce9844e9-1a3b-4247-97d4-ebf66e973fe8] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.624 seconds (process running for 2.461)
+2025-10-08 12:01:55 [Trace Id: ] [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 12:01:55 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 12:06:52 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23684 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 12:06:52 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 12:06:52 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-08 12:06:52 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-08 12:06:53 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 12:06:53 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:06:53 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 12:06:53 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 12:06:53 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 12:06:53 [Trace Id: 7507d03a-ecb9-439a-abfe-3ea1e3eeabe0] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 898 ms
+2025-10-08 12:06:53 [Trace Id: eeb504bd-85b0-4568-8fd9-c0950f7226b6] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 12:06:53 [Trace Id: eeb504bd-85b0-4568-8fd9-c0950f7226b6] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 12:06:53 [Trace Id: eeb504bd-85b0-4568-8fd9-c0950f7226b6] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 12:06:53 [Trace Id: eeb504bd-85b0-4568-8fd9-c0950f7226b6] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 1.737 seconds (process running for 2.406)
+2025-10-08 12:06:57 [Trace Id: ] [http-nio-90-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08 12:06:57 [Trace Id: ] [http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-08 12:06:57 [Trace Id: ] [http-nio-90-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-10-08 12:06:57 [Trace Id: e8ddbba6-49e2-4fcf-8be7-0ca15f4ab878] [http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Request Method: GET, Request URL: http://172.21.5.5:90/info
+2025-10-08 12:06:57 [Trace Id: e8ddbba6-49e2-4fcf-8be7-0ca15f4ab878] [http-nio-90-exec-1] INFO  log.trace.interceptor.LoggingFilter - Response Status: 200
+2025-10-08 12:07:48 [Trace Id: ] [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-10-08 12:07:48 [Trace Id: ] [Thread-1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 12:07:48 [Trace Id: ] [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:48 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 12:07:48 [Trace Id: ] [Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23684 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 12:07:48 [Trace Id: a46055db-3d24-4f88-8980-1759ab3c0b7b] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 132 ms
+2025-10-08 12:07:48 [Trace Id: e1df4db4-0c4b-4ccf-99ff-a77836718756] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 12:07:48 [Trace Id: e1df4db4-0c4b-4ccf-99ff-a77836718756] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:48 [Trace Id: e1df4db4-0c4b-4ccf-99ff-a77836718756] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 12:07:48 [Trace Id: e1df4db4-0c4b-4ccf-99ff-a77836718756] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.222 seconds (process running for 57.356)
+2025-10-08 12:07:48 [Trace Id: e1df4db4-0c4b-4ccf-99ff-a77836718756] [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 12:07:49 [Trace Id: ] [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-10-08 12:07:49 [Trace Id: ] [Thread-5] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 12:07:49 [Trace Id: ] [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:49 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 12:07:49 [Trace Id: ] [Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:49 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23684 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 12:07:49 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 12:07:49 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 12:07:49 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:49 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 12:07:49 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 12:07:50 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 12:07:50 [Trace Id: 26a4bd28-918c-424a-b6cb-bd53cbbb0ec1] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 126 ms
+2025-10-08 12:07:50 [Trace Id: 6c3760c3-8aed-402c-b19c-4e5842c1b79c] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 12:07:50 [Trace Id: 6c3760c3-8aed-402c-b19c-4e5842c1b79c] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 12:07:50 [Trace Id: 6c3760c3-8aed-402c-b19c-4e5842c1b79c] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 12:07:50 [Trace Id: 6c3760c3-8aed-402c-b19c-4e5842c1b79c] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.202 seconds (process running for 59.025)
+2025-10-08 12:07:50 [Trace Id: 6c3760c3-8aed-402c-b19c-4e5842c1b79c] [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 12:08:25 [Trace Id: ] [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-10-08 12:08:25 [Trace Id: ] [Thread-9] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 12:08:25 [Trace Id: ] [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:08:25 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-10-08 12:08:25 [Trace Id: ] [Thread-9] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-90"]
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  log.trace.LogTraceApplication - Starting LogTraceApplication using Java 24.0.2 with PID 23684 (F:\WORKSPACE-IDE\log-trace\target\classes started by m0196 in F:\WORKSPACE-IDE\log-trace)
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  log.trace.LogTraceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 90 (http)
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-90"]
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-08 12:08:25 [Trace Id: f83027ff-ee16-47c5-81b6-b3c5dad420c6] [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 136 ms
+2025-10-08 12:08:25 [Trace Id: a7a489f2-77db-4695-a702-73a2c848c809] [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-10-08 12:08:25 [Trace Id: a7a489f2-77db-4695-a702-73a2c848c809] [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-90"]
+2025-10-08 12:08:25 [Trace Id: a7a489f2-77db-4695-a702-73a2c848c809] [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 90 (http) with context path '/'
+2025-10-08 12:08:25 [Trace Id: a7a489f2-77db-4695-a702-73a2c848c809] [restartedMain] INFO  log.trace.LogTraceApplication - Started LogTraceApplication in 0.211 seconds (process running for 94.254)
+2025-10-08 12:08:25 [Trace Id: a7a489f2-77db-4695-a702-73a2c848c809] [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-10-08 12:08:45 [Trace Id: ] [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-08 12:08:45 [Trace Id: ] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
